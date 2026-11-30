@@ -1,0 +1,9 @@
+.git
+.github
+__pycache__
+*.pyc
+.env
+.env.*
+data
+*.db
+.secret_key
